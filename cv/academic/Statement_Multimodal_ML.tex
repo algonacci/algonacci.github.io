@@ -1,0 +1,38 @@
+\documentclass[11pt,a4paper]{article}
+\input{preamble.tex}
+\setlength{\parskip}{0.55em}
+\begin{document}
+\letterhead{Statement of motivation}{PhD position in multimodal machine learning, Uppsala University, UFV-PA 2026/3852}
+
+I am applying for the PhD position in the project on trustworthy multimodal AI for rare cardiovascular phenotypes in zebrafish. I am a master's student in computer science at Universitas Esa Unggul in Jakarta. In 2026 I was first author of eleven IEEE conference papers, including two on medical image classification and four on retrieval and language-model systems. Your project needs both, together with a question my own work keeps running into: when should a model's answer be trusted?
+
+\textbf{Why this project}
+
+The result I would most like to build on comes from our paper on liver fibrosis staging from ultrasound. We trained nine CNNs in 34 runs over several random seeds. Four of them finished near 98\% accuracy, and paired McNemar tests found no significant difference between any two of the four. Accuracy could not tell us which model to choose. Calibration did separate them: expected calibration error ranged from 0.8\% to 1.4\%. If a confidence score decides which images a person reviews, that difference matters more than a few tenths of a point in accuracy.
+
+The study also showed me the limits of what we could claim. The dataset had no patient identifiers, so we split by image, and the absolute accuracies are probably optimistic. In our glaucoma paper we could split by patient. With 82 test images from 30 patients, the bootstrap intervals of the leading models overlapped and we could not rank them. Rare phenotypes make this problem harder, because the cases that matter most are the ones with the fewest examples.
+
+I have read the group's recent work with this in mind. REPVLM uses the density of an embedding as a measure of what a vision-language model does not know. PROVE gives each image patch a Beta distribution, so the model can also signal that the thing described is absent. A question I would like to study is how these ideas behave when a rare phenotype and a poor-quality image both fall in a sparse region of the embedding space. The model is right to be unsure in both cases, but a biologist would want to look closely at the first and retake the second. Retrieved evidence, such as similar annotated images or passages from the literature, may help tell them apart.
+
+\textbf{What I would bring}
+
+\textit{Retrieval.} My ISIBER paper combines lexical and dense retrieval, re-ranks the results using metadata, and uses SHAP to show which query terms drove a match. In a second study, on 713,044 Indonesian Wikipedia articles, BM25 alone reached a mean reciprocal rank of 0.917 and adding dense embeddings raised it only to 0.925, so I test simple baselines before trusting a larger model. I also co-authored a pilot on a support agent for connected devices. On 30 questions, blind human ratings rose from 2.53 with articles alone to 4.40 when the agent could also retrieve device records and telemetry.
+
+\textit{Experimental practice.} I work in Python and PyTorch. In the medical imaging papers we reported several seeds, bootstrap intervals and paired tests, and we stated where the data could not support a ranking. My master's thesis is in a different area, tracking rental wheelchairs with battery-powered devices, but it is designed with the same habits: paired field runs, and an ablation to separate the effect of the firmware from the effect of the hardware.
+
+\textit{Building systems that run.} I have built and operated retrieval and language-model software, including a pipeline that uses a vision-language model to extract structured data from identity cards. I can take responsibility for the data pipelines and tools that let biologists on the project try a method early.
+
+\textbf{What I would need to learn}
+
+My published work uses calibration error, bootstrap intervals and significance tests to evaluate models. I have not yet designed a probabilistic model of my own, and I would want to take courses in Bayesian statistics and probabilistic machine learning in the first year. I have used vision-language models in applications but have not published on training or adapting one. I have no background in zebrafish biology and would depend on the biologists in the project to tell me which errors matter.
+
+My route into the field was not direct. My bachelor's degree is in hospitality and tourism. I moved into machine learning through two training programmes in 2021 and 2022, worked as an AI developer, mentored machine learning students at Bangkit Academy for two years, and then started a master's degree in computer science, where my GPA is 4.00. A PhD would give me several years on one problem with people who know the probabilistic side far better than I do. That is what I am looking for after a year of many short papers.
+
+\textbf{Practical information}
+
+I expect to complete my master's degree by February 2027 at the latest. My earliest possible start date is 5 April 2027. The current draft of my thesis (in Indonesian) and an English summary are attached. The field results are not in the draft yet. My publications are listed in my CV.
+
+\vspace{0.3cm}
+Eric Julianto\\
+Jakarta, \todo{date of submission}
+\end{document}
