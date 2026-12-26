@@ -1,5 +1,12 @@
 \documentclass[11pt,a4paper]{article}
 \input{preamble.tex}
+\providecommand{\cvfocus}{Retrieval, language models, evaluation}
+\providecommand{\cvinterests}{Retrieval-grounded answers from language models, tool-using agents, and evaluation protocols that report calibration, uncertainty and statistical significance.}
+\providecommand{\cvthesisnote}{Draft and English summary attached.}
+\providecommand{\cvenglish}{\todo{IELTS or TOEFL iBT score, if available}}
+\providecommand{\cvreferences}{\todo{Confirm both referees agree, then add email and phone}\par
+Prof. Dr. Vitri Tundjungsari, Universitas Esa Unggul. Master's thesis supervisor and co-author.\par
+Budi Tjahjono, Universitas Esa Unggul. Co-author.}
 \hypersetup{pdftitle={Eric Julianto - Academic CV}}
 \pagestyle{plain}
 \newlist{pubs}{enumerate}{1}
@@ -9,19 +16,19 @@
 \begin{center}
 \cvname{Eric Julianto}
 
-\cvtagline{Master's student in Computer Science | Retrieval, language models, evaluation}
+\cvtagline{Master's student in Computer Science | \cvfocus}
 
 \contactblock
 \end{center}
 
 \cvsection{Research interests}
-Retrieval-grounded answers from language models, tool-using agents, and evaluation protocols that report calibration, uncertainty and statistical significance.
+\cvinterests
 
 \cvsection{Education}
 \cvsubsection{Universitas Esa Unggul, Jakarta}{Mar 2025 -- present}{Master's degree in Computer Science (Magister Ilmu Komputer), in progress}
 \begin{itemize}
   \item GPA 4.00 of 4.00. Expected completion: February 2027 at the latest.
-  \item Thesis: design and implementation of a 4G LTE and GPS asset tracking system for wheelchair management in semi-restricted environments. The study is designed to compare two tracking devices in paired field runs and to separate the firmware contribution with an ablation. Draft and English summary attached.
+  \item Thesis: design and implementation of a 4G LTE and GPS asset tracking system for wheelchair management in semi-restricted environments. The study is designed to compare two tracking devices in paired field runs and to separate the firmware contribution with an ablation. \cvthesisnote
   \item Supervisor: Prof. Dr. Vitri Tundjungsari.
 \end{itemize}
 
@@ -67,6 +74,7 @@ Retrieval-grounded answers from language models, tool-using agents, and evaluati
   \item J. M. Adib, W. P. Magribi, M. F. Qusyairy, \me, K. F. Rhomadon. Integration of Static Knowledge and Telemetry Data for an IoT-Based Customer Support AI Agent. \textit{IJSECS}, 6(3), 2026. \doi{10.35870/ijsecs.v6i3.7875}
 \end{pubs}
 
+\ifdefined\surveysecond\input{pubs_survey.tex}\fi
 \pubgroup{Computer vision, speech and applied machine learning}
 \begin{pubs}
   \item \me, F. A. J. Rosyidi, V. Tundjungsari. Automatic Plate Number Recognition (APNR) Using Deep Learning with YOLOv8 and TrOCR. \textit{IEEE ISIBER}, 2026, pp. 565--569. \doi{10.1109/ISIBER68248.2026.11470508}
@@ -91,13 +99,7 @@ Retrieval-grounded answers from language models, tool-using agents, and evaluati
   \item S. A. Ardiyansa, N. C. Maharani, S. Anam, \me. Optimizing Heart Attack Diagnosis Using Random Forest with Bat Algorithm and Greedy Crossover Technique. \textit{BAREKENG}, 18(2), 2024, pp. 1053--1066. \doi{10.30598/barekengvol18iss2pp1053-1066}
 \end{pubs}
 
-\pubgroup{Survey research and public administration}
-\begin{pubs}
-  \item \me, V. S. Soeprapto, S. A. Ardiyansa. The effect of the 6A components on visitor satisfaction at Taman Fatahillah, Kota Tua Jakarta (in Indonesian). \textit{Jurnal Manajemen Perhotelan dan Pariwisata}, 7(2), 2024, pp. 64--74. \doi{10.23887/jmpp.v7i2.70192}
-  \item J. Matthew, V. S. Soeprapto, \me. The effect of store atmosphere on purchase decisions at Groen Kopi (in Indonesian). \textit{Jurnal Manajemen Perhotelan dan Pariwisata}, 6(2), 2023, pp. 430--439. \doi{10.23887/jmpp.v6i2.61975}
-  \item I. Ardiansyah, \me. Visitor perceptions of tourism infrastructure after the revitalisation of Kota Tua Jakarta (in Indonesian). \textit{Jurnal Manajemen Perhotelan dan Pariwisata}, 6(1), 2023, pp. 194--206. \doi{10.23887/jmpp.v6i1.57879}
-  \item F. R. Wijaya, \me. Optimizing Decentralization to Achieve a Balance Between Central and Regional Governments for Equitable Development. \textit{JIAPI}, 7(1), 2026.
-\end{pubs}
+\ifdefined\surveysecond\else\input{pubs_survey.tex}\fi
 
 \needspace{8\baselineskip}
 \cvsection{Selected software}
@@ -119,10 +121,8 @@ Retrieval-grounded answers from language models, tool-using agents, and evaluati
 \end{itemize}
 
 \cvsection{Languages}
-Indonesian. English: TOEFL equivalent score 567. \todo{IELTS or TOEFL iBT score, if available}
+Indonesian. English: TOEFL equivalent score 567. \cvenglish
 
 \cvsection{References}
-\todo{Confirm both referees agree, then add email and phone}\par
-Prof. Dr. Vitri Tundjungsari, Universitas Esa Unggul. Master's thesis supervisor and co-author.\par
-Budi Tjahjono, Universitas Esa Unggul. Co-author.
+\cvreferences
 \end{document}
